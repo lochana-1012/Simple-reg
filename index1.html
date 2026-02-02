@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Event Loop Visualizer</title>
+  <link rel="stylesheet" href="eventloop.css">
+</head>
+<body>
+  <div class="container">
+    <h2>JavaScript Event Loop Visualizer</h2>
+    <div class="legend">
+      <strong>Legend:</strong> <span style="background:#ffd54f; padding:2px 8px; border-radius:3px;">Executing</span> | Synchronous code runs first, then microtasks (e.g., Promises), then macrotasks (e.g., setTimeout).
+    </div>
+    <div class="queues">
+      <div class="queue" id="syncQueue">
+        <h3>Synchronous Stack</h3>
+        <div id="syncTasks"></div>
+      </div>
+      <div class="queue" id="microQueue">
+        <h3>Microtask Queue</h3>
+        <div id="microTasks"></div>
+      </div>
+      <div class="queue" id="macroQueue">
+        <h3>Macrotask Queue</h3>
+        <div id="macroTasks"></div>
+      </div>
+    </div>
+    <div class="controls">
+      <button id="startBtn">Start Demo</button>
+      <button id="resetBtn" disabled>Reset</button>
+    </div>
+    <div class="output" id="output"></div>
+  </div>
+  <script src="eventloop.js"></script>
+</body>
+</html>
